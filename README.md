@@ -7,7 +7,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-parthispro-181717?style=flat-square&logo=github)](https://github.com/parthispro)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-parth--gx-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/parth-gx)
 [![CTFtime](https://img.shields.io/badge/CTFtime-PGX-E01A22?style=flat-square)](https://ctftime.org/user/265829)
-[![CTFtime](https://img.shields.io/badge/CTFtime-PGX-E01A22?style=flat-square)](https://ctftime.org/team/444694)
+[![CTFtime](https://img.shields.io/badge/CTFtime-H3ap-E01A22?style=flat-square)](https://ctftime.org/team/444694)
 
 > *"What's the fun in sitting around with no tower of project ideas?"*
 
